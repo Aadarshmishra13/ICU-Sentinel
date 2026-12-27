@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ICU Sentinel - local databases and sensitive files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite3-journal
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+.secrets/
